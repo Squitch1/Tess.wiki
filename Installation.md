@@ -60,3 +60,16 @@ Install package:
 ```bash
 rpm -ivh ./tess-0.4-x86_64.deb
 ```
+
+
+## SNAP
+
+### Install
+
+Install SNAP if you don't have it with this [tutorial](https://snapcraft.io/docs/installing-snapd).
+
+Install package:
+
+```bash
+snap install tess
+```
