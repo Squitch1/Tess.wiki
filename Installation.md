@@ -1,5 +1,3 @@
-# Installation
-
 ## Archlinux
 
 ### Install with AUR
