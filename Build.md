@@ -1,5 +1,3 @@
-# Build
-
 Clone the project and switch to folder:
 ```bash
 git clone https://github.com/SquitchYT/Tess && cd Tess/
