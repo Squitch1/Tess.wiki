@@ -17,17 +17,23 @@ Tess-cli works with an argument system.
 ### Install a plugin
 For this example, I install discord-rpc plugin.
 ```bash
-tess-cli -R --plugin discord-rpc
+tess-cli -S --plugin discord-rpc
 ```
 
 ### Install a theme
 For this example, I install konsole theme.
 ```bash
-tess-cli -R --theme konsole
+tess-cli -S --theme konsole
 ```
 
 ### Install a plugin and a theme
 For this example, I install discord-rpc plugin and konsole theme.
 ```bash
 tess-cli -R --plugin discord-rpc --theme konsole
+```
+
+### Remove a plugin
+For this example, I remove discord-rpc plugin.
+```bash
+tess-cli -R --plugin discord-rpc
 ```
