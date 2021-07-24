@@ -29,7 +29,7 @@ tess-cli -S --theme konsole
 ### Install a plugin and a theme
 For this example, I install discord-rpc plugin and konsole theme.
 ```bash
-tess-cli -R --plugin discord-rpc --theme konsole
+tess-cli -S --plugin discord-rpc --theme konsole
 ```
 
 ### Remove a plugin
