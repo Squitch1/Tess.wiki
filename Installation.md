@@ -15,7 +15,7 @@ yay -S tess-nightly
 
 ### Install with deb package
 
-Link: https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4-x86_64.deb
+Link: https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.deb
 
 Install wget to download:
 
@@ -26,20 +26,20 @@ apt install wget
 Download the file:
 
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4-x86_64.deb
+wget https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.deb
 ```
 
 Install package:
 
 ```bash
-apt install ./tess-0.4-x86_64.deb
+apt install ./tess-0.4.2-x86_64.deb
 ```
 
 ## RedHat/Fedora
 
 ### Install with RPM package
 
-Link: https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4-x86_64.rpm
+Link: https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4.2-x86_64.rpm
 
 Install wget to download:
 
@@ -50,13 +50,13 @@ dnf install wget
 Download the file:
 
 ```bash
-https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4-x86_64.rpm
+https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.rpm
 ```
 
 Install package:
 
 ```bash
-rpm -ivh ./tess-0.4-x86_64.deb
+rpm -ivh ./tess-0.4.2-x86_64.rpm
 ```
 
 
