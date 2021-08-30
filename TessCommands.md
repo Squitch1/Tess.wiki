@@ -1,6 +1,6 @@
 Some infos for tess commands.
 
-## Arguments list
+## Flags
 
 `--workdir || --cd` Change start directory
 
