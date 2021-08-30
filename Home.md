@@ -1,4 +1,4 @@
-# Tess
+## Tess
 Tess is a hackable, simple, rapid and beautiful terminal for the new era of technology.
 
 ## Getting started
