@@ -2,10 +2,10 @@ Tess-cli works with an argument system.
 
 ## Arguments list
 
-`-S` Install a package
+`-S` Install a package.
 <br>
 <br>
-`-R` Remove a package
+`-R` Remove a package.
 <br>
 <br>
 `--theme` Must be associated with `-S` or `-R`. It allows to specify the name of a theme package.
