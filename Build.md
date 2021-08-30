@@ -3,7 +3,7 @@ Clone the project and switch to folder:
 git clone https://github.com/SquitchYT/Tess && cd Tess/
 ```
 
-Install dependencies with [pnpm](https://pnpm.io/) or [npm](https://www.npmjs.com/):
+Install dependencies with [npm](https://www.npmjs.com/):
 ```bash
 npm i
 ```
