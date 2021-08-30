@@ -1,6 +1,6 @@
 Tess-cli works with an argument system.
 
-## Arguments list:
+## Arguments list
 
 `-S` Install a package
 <br>
