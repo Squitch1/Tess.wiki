@@ -10,7 +10,7 @@ Example with yay:
 yay -S tess-nightly
 ```
 
-## Debian/Ubuntu
+## Debian-Ubuntu
 ### Install with deb package
 Link: https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.deb
 
@@ -29,7 +29,7 @@ Install package:
 apt install -f ./tess-0.4.2-x86_64.deb
 ```
 
-## RedHat/Fedora
+## RedHat-Fedora
 ### Install with RPM package
 Link: https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4.2-x86_64.rpm
 
