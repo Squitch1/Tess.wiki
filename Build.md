@@ -1,4 +1,4 @@
-**You need [Git](https://git-scm.com/), [Nodejs](https://nodejs.org), [npm](https://www.npmjs.com/) and [Python](https://www.python.org/) (>=3.9).**
+**You need [Git](https://git-scm.com/), [Nodejs](https://nodejs.org), [npm](https://www.npmjs.com/) and [Python](https://www.python.org/) (>=3.6).**
 <br>
 <br>
 
