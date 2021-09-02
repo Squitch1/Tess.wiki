@@ -1,6 +1,7 @@
 ## Archlinux
 
-### Install with AUR
+### Updating Soon
+<!--### Install with AUR
 Link: https://aur.archlinux.org/packages/tess-nightly
 
 You can use a AUR package manager as [yay](https://github.com/Jguer/yay) or [pamac](https://gitlab.manjaro.org/applications/pamac/) for example.
@@ -8,7 +9,7 @@ You can use a AUR package manager as [yay](https://github.com/Jguer/yay) or [pam
 Example with yay:
 ```sh
 yay -S tess-git
-```
+```-->
 
 ## Debian-Ubuntu
 ### Install with deb package
