@@ -1,7 +1,7 @@
 ## Archlinux
 
 ### Updating Soon
-#### Do **not** donwload tess-git on AUR
+#### Do not donwload tess-git on AUR
 <!--### Install with AUR
 Link: https://aur.archlinux.org/packages/tess-nightly
 
