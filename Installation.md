@@ -1,16 +1,31 @@
 ## Archlinux
-
-### Updating Soon
-#### Do not donwload tess-git on AUR
-<!--### Install with AUR
-Link: https://aur.archlinux.org/packages/tess-nightly
+### Install with AUR
+Link: https://aur.archlinux.org/packages/tess-git
 
 You can use a AUR package manager as [yay](https://github.com/Jguer/yay) or [pamac](https://gitlab.manjaro.org/applications/pamac/) for example.
 
 Example with yay:
 ```sh
 yay -S tess-git
-```-->
+```
+
+### Install with archive
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-git-x86_64.pkg.tar.zst
+
+Install wget to download:
+```bash
+pacman -S wget
+```
+
+Download the file:
+```bash
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-git-x86_64.pkg.tar.zst
+```
+
+Install package:
+```bash
+pacman -U ./tess-git-x86_64.pkg.tar.zst
+```
 
 ## Debian-Ubuntu
 ### Install with deb package
