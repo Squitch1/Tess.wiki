@@ -52,7 +52,7 @@ rpm -Uvh ./tess-0.5.0-x86_64.rpm
 
 ## Windows
 ### Install 
-Downlaod and Execute the [setup](https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-setup-0.5.0.exe)
+Download and execute the [setup](https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-setup-0.5.0.exe)
 
 
 
