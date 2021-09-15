@@ -42,7 +42,7 @@ dnf install wget
 
 Download the file:
 ```bash
-https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.rpm
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.rpm
 ```
 
 Install package:
