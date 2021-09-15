@@ -14,7 +14,7 @@ yay -S tess-git
 
 ## Debian-Ubuntu
 ### Install with deb package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.deb
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.deb
 
 Install wget to download:
 ```bash
@@ -23,17 +23,17 @@ apt install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.deb
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.deb
 ```
 
 Install package:
 ```bash
-apt install -f ./tess-0.4.2-x86_64.deb
+apt install -f ./tess-0.5.0-x86_64.deb
 ```
 
 ## RedHat-Fedora
 ### Install with RPM package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.4/tess-0.4.2-x86_64.rpm
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.rpm
 
 Install wget to download:
 ```bash
@@ -42,15 +42,15 @@ dnf install wget
 
 Download the file:
 ```bash
-https://github.com/SquitchYT/Tess/releases/download/0.4.2/tess-0.4.2-x86_64.rpm
+https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-0.5.0-x86_64.rpm
 ```
 
 Install package:
 ```bash
-rpm -ivh ./tess-0.4.2-x86_64.rpm
+rpm -Uvh ./tess-0.5.0-x86_64.rpm
 ```
 
-## Snap
+<!--## Snap
 ### Install
 Install Snap if you don't have it with this [tutorial](https://snapcraft.io/docs/installing-snapd).
 
@@ -58,4 +58,4 @@ Install package:
 
 ```bash
 snap install tess
-```
+```-->
