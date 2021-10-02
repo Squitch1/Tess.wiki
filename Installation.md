@@ -17,14 +17,9 @@ Install wget to download:
 pacman -S wget
 ```
 
-Download the file:
+Download and install the package:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-git-x86_64.pkg.tar.zst
-```
-
-Install package:
-```bash
-pacman -U ./tess-git-x86_64.pkg.tar.zst
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.0/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
 ```
 
 ## Debian-Ubuntu
