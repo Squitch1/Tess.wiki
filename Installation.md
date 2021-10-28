@@ -38,7 +38,7 @@ wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64
 
 Install package:
 ```bash
-apt install -f ./tess-0.5.0-x86_64.deb
+apt install -f ./tess-0.5.2-x86_64.deb
 ```
 
 ## RedHat-Fedora
@@ -57,7 +57,7 @@ wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64
 
 Install package:
 ```bash
-rpm -Uvh ./tess-0.5.0-x86_64.rpm
+rpm -Uvh ./tess-0.5.2-x86_64.rpm
 ```
 
 ## Windows
