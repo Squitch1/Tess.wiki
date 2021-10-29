@@ -17,35 +17,37 @@ Then create three dictionaries in your JSON named `terminal`, `app` and `theme` 
 <br>
 `background`: The terminal background color.
 <br>
-`yellow`: The shade of yellow used.
-<br>
-`magenta`: The shade of magenta used.
-<br>
-`brightMagenta`: The shade of bright magenta used.
-<br>
 `black`: The shade of black used.
-<br>
-`brightYellow`: The shade of bright yellow used.
-<br>
-`red`: The shade of red used.
-<br>
-`brightRed`: The shade of bright red used.
 <br>
 `blue`: The shade of blue used.
 <br>
 `cyan`: The shade of cyan used.
 <br>
+`green`: The shade of green used.
+<br>
+`magenta`: The shade of magenta used.
+<br>
+`red`: The shade of red used.
+<br>
+`White`: The shade of White used.
+<br>
+`yellow`: The shade of yellow used.
+<br>
+`brightBlack`: The shade of bright black used.
+<br>
+`brightBlue`: The shade of bright blue used.
+<br>
 `brightCyan`: The shade of bright cyan used.
 <br>
 `brightGreen`: The shade of bright green used.
 <br>
-`green`: The shade of green used.
+`brightMagenta`: The shade of bright magenta used.
 <br>
-`brightBlack`: The shade of bright black used.
+`brightRed`: The shade of bright red used.
 <br>
 `brightWhite`: The shade of bright white used.
 <br>
-`White`: The shade of White used.
+`brightYellow`: The shade of bright yellow used.
 
 ## App keys
 `textColor`: The default text color.
