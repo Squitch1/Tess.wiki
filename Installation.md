@@ -10,7 +10,7 @@ yay -S tess-git
 ```
 
 ### Install with archive
-Link: https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-git-x86_64.pkg.tar.zst
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-git-x86_64.pkg.tar.zst
 
 Install wget to download:
 ```bash
@@ -19,7 +19,7 @@ pacman -S wget
 
 Download and install the package:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
 ```
 
 ## Debian-Ubuntu
@@ -44,7 +44,7 @@ apt update && apt install tess
 ```
 
 ### Install with deb package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64.deb
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess_0.5.3-1_all.deb
 
 Install wget to download:
 ```bash
@@ -53,17 +53,17 @@ apt install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64.deb
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess_0.5.3-1_all.deb
 ```
 
 Install package:
 ```bash
-apt install -f ./tess-0.5.2-x86_64.deb
+apt install -f ./tess_0.5.3-1_all.deb
 ```
 
 ## RedHat-Fedora
 ### Install with RPM package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64.rpm
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-0.5.3-x86_64.rpm
 
 Install wget to download:
 ```bash
@@ -72,18 +72,18 @@ dnf install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64.rpm
+wget https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-0.5.3-x86_64.rpm
 ```
 
 Install package:
 ```bash
-rpm -Uvh ./tess-0.5.2-x86_64.rpm
+rpm -Uvh ./tess-0.5.3-x86_64.rpm
 ```
 
 ## Windows
 ### Install 
 Download and execute the setup
-Link: https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-setup.exe
+Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-setup.exe
 
 
 <!--## Snap
