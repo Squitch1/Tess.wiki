@@ -23,6 +23,26 @@ wget https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-git-x86_64.p
 ```
 
 ## Debian-Ubuntu
+### Install with Tess Debian repository
+Install requirements:
+```bash
+apt install curl apt-transport-https gnupg2
+```
+Import GPG key:
+```bash
+curl https://apt.tessapp.dev/key.gpg | apt-key add -
+```
+
+Add the repository in `/etc/apt/sources.list.d/`:
+```bash
+echo "deb https://apt.tessapp.dev/ stable main" >> /etc/apt/sources.list.d/tess-packages.list
+```
+
+Update repositories and install package:
+```bash
+apt update && apt install tess
+```
+
 ### Install with deb package
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.2/tess-0.5.2-x86_64.deb
 
