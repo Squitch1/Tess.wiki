@@ -62,6 +62,22 @@ apt install -f ./tess_0.5.3-1_all.deb
 ```
 
 ## RedHat-Fedora
+### Install with Tess RPM repository
+Install requirement:
+```bash
+yum install curl 
+```
+
+Add the repository in `/etc/yum.repos.d/`:
+```bash
+curl https://rpm.tessapp.dev/tess.repo > /etc/yum.repos.d/tess.repo
+```
+
+Update repositories and install package:
+```bash
+yum check-update && yum install tess
+```
+
 ### Install with RPM package
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-0.5.3-x86_64.rpm
 
