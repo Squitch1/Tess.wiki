@@ -2,7 +2,7 @@
 ### Install with AUR
 Link: https://aur.archlinux.org/packages/tess-git
 
-You can use a AUR package manager as [yay](https://github.com/Jguer/yay) or [pamac](https://gitlab.manjaro.org/applications/pamac/) for example.
+You can use an AUR package manager as [yay](https://github.com/Jguer/yay) or [pamac](https://gitlab.manjaro.org/applications/pamac/) for example.
 
 Example with yay:
 ```sh
