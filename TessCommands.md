@@ -4,7 +4,7 @@ Some infos for tess commands.
 
 `--workdir || --cd` Change start directory
 
-`--e` || `--command` Choose command to execute on Tess start.
+`--e || --command` Choose command to execute on Tess start.
 
 `--newtab` Open a new tab in Tess. If no Tess instance is running, a new one will be created.
 
