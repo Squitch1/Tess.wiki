@@ -83,7 +83,7 @@ Link: https://github.com/SquitchYT/Tess/releases/download/0.5.3/tess-0.5.3-x86_6
 
 Install wget to download:
 ```bash
-dnf install wget
+yum install wget
 ```
 
 Download the file:
