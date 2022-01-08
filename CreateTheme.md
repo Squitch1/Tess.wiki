@@ -66,3 +66,5 @@ Then create three dictionaries in your JSON named `terminal`, `app` and `theme` 
 <br>
 `buttonRadius`: The button radius percentage.
 <br>
+`appBackground`: The background of all panels except the terminals.
+<br>
