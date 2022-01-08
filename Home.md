@@ -7,7 +7,7 @@ Check the [Installation page](https://github.com/SquitchYT/Tess/wiki/Installatio
 Then, check the [Use page](https://github.com/SquitchYT/Tess/wiki/Use).
 
 ### Discord Support
-Join the [Discord server](https://discord.com/invite/e3Dz5gwMfu) for support, help and discuss.
+Join the [Discord server](https://tessapp.dev/discord) for support, help and discuss.
 
 ### License
 **[Tess](https://github.com/SquitchYT/tess) | [Mozilla Public License 2.0](https://github.com/SquitchYT/Tess/blob/main/LICENSE)**
