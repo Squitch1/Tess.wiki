@@ -1,6 +1,6 @@
 First, create a JSON file, name it as follows: `the-name-of-the-theme.json`. The themes use defined color/elements keys.
 <br>
-**All colors must be enter in hexadecimal!**
+**All colors must be enter in hexadecimal, rgb or rgba!**
 
 Then create three dictionaries in your JSON named `terminal`, `app` and `theme` in `terminal` key, like that:
 ```json
