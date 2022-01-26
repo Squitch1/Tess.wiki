@@ -97,10 +97,19 @@ rpm -Uvh ./tess-0.5.4-x86_64.rpm
 ```
 
 ## Windows
-### Install 
+### Install with Chocolatey
+Start by installing Chocolatey, the installation information is available [here](https://chocolatey.org/install).
+
+If you want to have informations about the package it's available [here](https://community.chocolatey.org/packages/tess/).
+
+When all this is done you can now install the package:
+```bash
+choco install tess
+```
+
+### Install with setup file
 Download and execute the setup
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.4/tess-setup.exe
-
 
 <!--## Snap
 ### Install
