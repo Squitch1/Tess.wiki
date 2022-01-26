@@ -108,7 +108,8 @@ choco install tess
 ```
 
 ### Install with setup file
-Download and execute the setup
+Download and execute the setup.
+<br>
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.4/tess-setup.exe
 
 <!--## Snap
