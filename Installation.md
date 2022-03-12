@@ -96,6 +96,16 @@ Install package:
 rpm -Uvh ./tess-0.5.4-x86_64.rpm
 ```
 
+### Install with Snap
+Link: https://snapcraft.io/tess
+
+Install Snap if you don't have it with this [tutorial](https://snapcraft.io/docs/installing-snapd).
+
+Install package:
+```bash
+snap install tess
+```
+
 ## Windows
 ### Install with Chocolatey
 Start by installing Chocolatey, the installation information is available [here](https://chocolatey.org/install).
@@ -111,13 +121,3 @@ choco install tess
 Download and execute the setup.
 <br>
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.4/tess-setup.exe
-
-<!--## Snap
-### Install
-Install Snap if you don't have it with this [tutorial](https://snapcraft.io/docs/installing-snapd).
-
-Install package:
-
-```bash
-snap install tess
-```-->
