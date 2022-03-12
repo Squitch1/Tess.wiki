@@ -103,7 +103,7 @@ Install Snap if you don't have it with this [tutorial](https://snapcraft.io/docs
 
 Install package:
 ```bash
-snap install tess
+snap install tess --classic
 ```
 
 ## Windows
