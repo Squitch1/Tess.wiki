@@ -1,3 +1,4 @@
+# Linux
 ## Archlinux
 ### Install with AUR
 Link: https://aur.archlinux.org/packages/tess-git
@@ -96,7 +97,7 @@ Install package:
 rpm -Uvh ./tess-0.5.4-x86_64.rpm
 ```
 
-### Install with Snap
+## Snapcraft
 Link: https://snapcraft.io/tess
 
 Install Snap if you don't have it with this [tutorial](https://snapcraft.io/docs/installing-snapd).
@@ -106,8 +107,8 @@ Install package:
 snap install tess --classic
 ```
 
-## Windows
-### Install with Chocolatey
+# Windows
+## Chocolatey
 Start by installing Chocolatey, the installation information is available [here](https://chocolatey.org/install).
 
 If you want to have informations about the package it's available [here](https://community.chocolatey.org/packages/tess/).
@@ -117,7 +118,7 @@ When all this is done you can now install the package:
 choco install tess
 ```
 
-### Install with setup file
+## Manually
 Download and execute the setup.
 <br>
 Link: https://github.com/SquitchYT/Tess/releases/download/0.5.4/tess-setup.exe
