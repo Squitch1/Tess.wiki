@@ -118,6 +118,15 @@ When all this is done you can now install the package:
 choco install tess
 ```
 
+## Winget
+Start by installing Winget, the installation information is available [here](https://github.com/microsoft/winget-cli).
+
+When this is done you can now install the package:
+```bash
+winget install Squitch.Tess
+```
+
+
 ## Manually
 Download and execute the setup.
 <br>
