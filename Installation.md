@@ -31,12 +31,12 @@ apt install curl apt-transport-https gnupg2
 ```
 Import GPG key:
 ```bash
-curl https://apt.tessapp.dev/key.gpg | apt-key add -
+curl -s https://apt.tessapp.dev/key.gpg | gpg --dearmor | tee /usr/share/keyrings/tess.gpg > /dev/null
 ```
 
 Add the repository in `/etc/apt/sources.list.d/`:
 ```bash
-echo "deb https://apt.tessapp.dev/ stable main" >> /etc/apt/sources.list.d/tess-packages.list
+echo 'deb [signed-by=/usr/share/keyrings/tess.gpg] https://apt.tessapp.dev stable main' >> /etc/apt/sources.list.d/tess-packages.list
 ```
 
 Update repositories and install package:
