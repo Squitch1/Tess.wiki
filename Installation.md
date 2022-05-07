@@ -11,7 +11,7 @@ yay -S tess-git
 ```
 
 ### Install with archive
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess-git-x86_64.pkg.tar.zst
+Link: https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess-git-x86_64.pkg.tar.zst
 
 Install wget to download:
 ```bash
@@ -20,7 +20,7 @@ pacman -S wget
 
 Download and install the package:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
+wget https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
 ```
 
 ## Debian-Ubuntu
@@ -45,7 +45,7 @@ apt update && apt install tess
 ```
 
 ### Install with deb package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess_0.6.0-1_all.deb
+Link: https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess_0.6.1-1_all.deb
 
 Install wget to download:
 ```bash
@@ -54,12 +54,12 @@ apt install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess_0.6.0-1_all.deb
+wget https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess_0.6.1-1_all.deb
 ```
 
 Install package:
 ```bash
-apt install -f ./tess_0.6.0-1_all.deb
+apt install -f ./tess_0.6.1-1_all.deb
 ```
 
 ## RedHat-Fedora
@@ -80,7 +80,7 @@ yum check-update && yum install tess
 ```
 
 ### Install with RPM package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess-0.6.0-x86_64.rpm
+Link: https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess-0.6.1-x86_64.rpm
 
 Install wget to download:
 ```bash
@@ -89,12 +89,12 @@ yum install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess-0.6.0-x86_64.rpm
+wget https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess-0.6.1-x86_64.rpm
 ```
 
 Install package:
 ```bash
-rpm -Uvh ./tess-0.6.0-x86_64.rpm
+rpm -Uvh ./tess-0.6.1-x86_64.rpm
 ```
 
 ## Snapcraft
@@ -130,4 +130,4 @@ winget install Squitch.Tess
 ## Manually
 Download and execute the setup.
 <br>
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.0/tess-setup.exe
+Link: https://github.com/SquitchYT/Tess/releases/download/0.6.1/tess-setup.exe
