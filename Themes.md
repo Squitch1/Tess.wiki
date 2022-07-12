@@ -40,4 +40,8 @@
 <strong>Description</strong>: 
 <br>
 <strong>Installation</strong>: <code>tess-cli -S --theme ubuntu</code>
+</details><details><summary><strong>Oceanic</strong></summary>
+<strong>Description</strong>: 
+<br>
+<strong>Installation</strong>: <code>tess-cli -S --theme oceanic</code>
 </details>
