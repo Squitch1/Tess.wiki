@@ -44,4 +44,8 @@
 <strong>Description</strong>: 
 <br>
 <strong>Installation</strong>: <code>tess-cli -S --theme oceanic</code>
+</details><details><summary><strong>Belafonte Night</strong></summary>
+<strong>Description</strong>: 
+<br>
+<strong>Installation</strong>: <code>tess-cli -S --theme belafonte-night</code>
 </details>
