@@ -21,9 +21,9 @@
 <br>
 <strong>Installation</strong>: <code>tess-cli -S --theme konsole</code>
 </details><details><summary><strong>Midnight</strong></summary>
-<strong>Description</strong>: <code>tess-cli -S --theme midnight</code>
+<strong>Description</strong>:
 <br>
-<strong>Installation</strong>: 
+<strong>Installation</strong>: <code>tess-cli -S --theme midnight</code>
 </details><details><summary><strong>Nordic</strong></summary>
 <strong>Description</strong>: 
 <br>
