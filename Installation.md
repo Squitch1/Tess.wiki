@@ -11,7 +11,7 @@ yay -S tess-git
 ```
 
 ### Install with archive
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess-git-x86_64.pkg.tar.zst
+Link: https://github.com/Squitch1/Tess/releases/download/0.6.2/tess-git-x86_64.pkg.tar.zst
 
 Install wget to download:
 ```bash
@@ -20,7 +20,7 @@ pacman -S wget
 
 Download and install the package:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
+wget https://github.com/Squitch1/Tess/releases/download/0.6.2/tess-git-x86_64.pkg.tar.zst && pacman -U ./tess-git-x86_64.pkg.tar.zst
 ```
 
 ## Debian-Ubuntu
@@ -45,7 +45,7 @@ apt update && apt install tess
 ```
 
 ### Install with deb package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess_0.6.2-1_all.deb
+Link: https://github.com/Squitch1/Tess/releases/download/0.6.2/tess_0.6.2-1_all.deb
 
 Install wget to download:
 ```bash
@@ -54,7 +54,7 @@ apt install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess_0.6.2-1_all.deb
+wget https://github.com/Squitch1/Tess/releases/download/0.6.2/tess_0.6.2-1_all.deb
 ```
 
 Install package:
@@ -80,7 +80,7 @@ yum check-update && yum install tess
 ```
 
 ### Install with RPM package
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess-0.6.2-x86_64.rpm
+Link: https://github.com/Squitch1/Tess/releases/download/0.6.2/tess-0.6.2-x86_64.rpm
 
 Install wget to download:
 ```bash
@@ -89,7 +89,7 @@ yum install wget
 
 Download the file:
 ```bash
-wget https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess-0.6.2-x86_64.rpm
+wget https://github.com/Squitch1/Tess/releases/download/0.6.2/tess-0.6.2-x86_64.rpm
 ```
 
 Install package:
@@ -130,4 +130,4 @@ winget install Squitch.Tess
 ## Manually
 Download and execute the setup.
 <br>
-Link: https://github.com/SquitchYT/Tess/releases/download/0.6.2/tess-setup.exe
+Link: https://github.com/Squitch1/Tess/releases/download/0.6.2/tess-setup.exe
