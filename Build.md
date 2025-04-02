@@ -6,7 +6,7 @@ On MacOS, an installed version of [XCode](https://developer.apple.com/xcode/) is
 
 Clone the project and switch to folder:
 ```bash
-git clone https://github.com/SquitchYT/Tess && cd Tess/
+git clone https://github.com/Squitch1/Tess && cd Tess/
 ```
 
 Install dependencies with [npm](https://www.npmjs.com/):
